@@ -61,15 +61,15 @@ class LinkedList:
  
  
 
-llist = LinkedList()
-llist.push(7)
-llist.push(1)
-llist.push(3)
-llist.push(2)
+       llist = LinkedList()
+       llist.push(7)
+       llist.push(1)
+       llist.push(3)
+       llist.push(2)
  
-print "Created Linked List: "
-llist.printList()
-llist.deleteNode(1) 
-print "\nLinked List after Deletion of 1:"
-llist.printList()
+       print "Created Linked List: "
+       llist.printList()
+       llist.deleteNode(1) 
+       print "\nLinked List after Deletion of 1:"
+       llist.printList()
  
