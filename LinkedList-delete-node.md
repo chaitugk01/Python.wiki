@@ -60,7 +60,7 @@ class LinkedList:
             temp = temp.next
  
  
-# Driver program
+
 llist = LinkedList()
 llist.push(7)
 llist.push(1)
