@@ -17,7 +17,9 @@ class Student:
         return self.address
         
 a = Student(215)
+
 a.setAddress('Banglore, India')
+
 print(a.getAddress())
 
 # output is banglore , india 
