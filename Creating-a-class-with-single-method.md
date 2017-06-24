@@ -1,4 +1,4 @@
-# Accessing a declaration 
+ Declaring a class with method in it 
 
 class Test: 
     
@@ -7,4 +7,5 @@ class Test:
         
 
 obj = Test()
+
 obj.a1() # fetching declaration in a1 
