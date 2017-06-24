@@ -12,4 +12,5 @@ class person:
         
 # passing gattupalli to method 
 p = person("Gattupalli")
+
 p.say_Hello()
